@@ -1,0 +1,86 @@
+
+/* Configuração geral da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Aparência do fundo */
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f0ef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Caixa principal */
+.container {
+    background: #fffaf5;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+h1 {
+    color: #b76e79;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+/* Mensagem dos jogadores */
+.mensagem {
+    color: #8f5b61;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Tabuleiro */
+.tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    grid-template-rows: repeat(3, 90px);
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+/* Quadradinhos */
+.celula {
+    background: #f3d6d0;
+    border: 2px solid #e9ec29;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: #a64d62;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.celula:hover {
+    background: #edc2c0;
+}
+
+/* Botão */
+button {
+    background: #27975f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito do botão */
+button:hover {
+    background: #a95769;
+}
